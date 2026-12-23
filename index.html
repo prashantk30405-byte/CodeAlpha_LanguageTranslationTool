@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lingua - Language Translator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <div class="logo">🌐 Lingua</div>
+            <p>Break Language Barriers With Smart Translation</p>
+        </header>
+
+        <main class="translator">
+
+            <div class="language-row">
+
+                <div class="language-box">
+                    <label for="sourceLang">Translate From</label>
+                    <select id="sourceLang">
+                        <option value="en">English</option>
+                        <option value="mr">Marathi</option>
+                        <option value="hi">Hindi</option>
+                        <option value="fr">French</option>
+                        <option value="es">Spanish</option>
+                        <option value="de">German</option>
+                        <option value="it">Italian</option>
+                        <option value="ja">Japanese</option>
+                        <option value="zh-CN">Chinese</option>
+                        <option value="ar">Arabic</option>
+                    </select>
+                </div>
+
+                <button class="swap-btn" id="swapBtn" type="button">
+                    ⇄
+                </button>
+
+                <div class="language-box">
+                    <label for="targetLang">Translate To</label>
+                    <select id="targetLang">
+                        <option value="mr">Marathi</option>
+                        <option value="en">English</option>
+                        <option value="hi">Hindi</option>
+                        <option value="fr">French</option>
+                        <option value="es">Spanish</option>
+                        <option value="de">German</option>
+                        <option value="it">Italian</option>
+                        <option value="ja">Japanese</option>
+                        <option value="zh-CN">Chinese</option>
+                        <option value="ar">Arabic</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="text-area-row">
+
+                <div class="text-card">
+                    <div class="card-heading">Enter Text</div>
+
+                    <textarea
+                        id="inputText"
+                        maxlength="5000"
+                        placeholder="Type your text here...">
+                    </textarea>
+
+                    <div class="card-footer">
+                        <span id="charCount">0 / 5000 characters</span>
+                        <button id="clearBtn" class="small-btn" type="button">
+                            Clear
+                        </button>
+                    </div>
+                </div>
+
+                <div class="text-card">
+                    <div class="card-heading">Translated Text</div>
+
+                    <div id="outputText" class="output-text">
+                        Your translation will appear here...
+                    </div>
+
+                    <div class="card-footer">
+                        <span id="status">Ready to translate</span>
+
+                        <div class="output-actions">
+                            <button id="speakBtn" class="small-btn" type="button">
+                                🔊 Speak
+                            </button>
+
+                            <button id="copyBtn" class="small-btn" type="button">
+                                📋 Copy
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <button id="translateBtn" class="translate-btn" type="button">
+                Translate Now →
+            </button>
+
+            <p id="message" class="message" role="status"></p>
+
+        </main>
+
+        <footer>
+            <p>Powered by MyMemory Translation API</p>
+            <p>CodeAlpha Artificial Intelligence Internship Project</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
